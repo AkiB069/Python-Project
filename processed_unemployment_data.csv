@@ -1,0 +1,1096 @@
+Country_Name,Country_Code,Year,Unemployment_Rate
+Afghanistan,AFG,2010,20.6
+Angola,AGO,2010,10.8
+Albania,ALB,2010,25.8
+Arab World,ARB,2010,25.02
+United Arab Emirates,ARE,2010,9.8
+Argentina,ARG,2010,19.5
+Armenia,ARM,2010,38.3
+Australia,AUS,2010,11.4
+Austria,AUT,2010,8.8
+Azerbaijan,AZE,2010,14.6
+Burundi,BDI,2010,10.8
+Belgium,BEL,2010,22.5
+Benin,BEN,2010,2.0
+Burkina Faso,BFA,2010,5.2
+Bangladesh,BGD,2010,8.2
+Bulgaria,BGR,2010,22.9
+Bahrain,BHR,2010,10.2
+"Bahamas, The",BHS,2010,36.0
+Bosnia and Herzegovina,BIH,2010,57.2
+Belarus,BLR,2010,13.2
+Belize,BLZ,2010,20.9
+Bolivia,BOL,2010,6.0
+Brazil,BRA,2010,17.2
+Barbados,BRB,2010,25.3
+Brunei Darussalam,BRN,2010,10.9
+Bhutan,BTN,2010,8.4
+Botswana,BWA,2010,33.0
+Central African Republic,CAF,2010,10.8
+Canada,CAN,2010,14.8
+Central Europe and the Baltics,CEB,2010,24.56
+Switzerland,CHE,2010,7.7
+Chile,CHL,2010,18.6
+China,CHN,2010,9.0
+Cote d'Ivoire,CIV,2010,6.2
+Cameroon,CMR,2010,6.4
+"Congo, Rep.",COG,2010,10.6
+Colombia,COL,2010,24.3
+Comoros,COM,2010,10.6
+Cabo Verde,CPV,2010,18.2
+Costa Rica,CRI,2010,17.0
+Caribbean small states,CSS,2010,25.0
+Cuba,CUB,2010,6.1
+Cyprus,CYP,2010,16.0
+Czech Republic,CZE,2010,18.5
+Germany,DEU,2010,9.7
+Denmark,DNK,2010,14.1
+Dominican Republic,DOM,2010,25.3
+Algeria,DZA,2010,22.2
+East Asia & Pacific (excluding high income),EAP,2010,11.0
+Early-demographic dividend,EAR,2010,14.25
+East Asia & Pacific,EAS,2010,10.93
+Europe & Central Asia (excluding high income),ECA,2010,19.22
+Europe & Central Asia,ECS,2010,20.43
+Ecuador,ECU,2010,11.3
+"Egypt, Arab Rep.",EGY,2010,26.3
+Euro area,EMU,2010,22.39
+Eritrea,ERI,2010,10.8
+Spain,ESP,2010,42.5
+Estonia,EST,2010,33.3
+Ethiopia,ETH,2010,7.4
+European Union,EUU,2010,22.16
+Fragile and conflict affected situations,FCS,2010,16.14
+Finland,FIN,2010,20.4
+Fiji,FJI,2010,20.1
+France,FRA,2010,22.6
+Gabon,GAB,2010,34.5
+United Kingdom,GBR,2010,19.6
+Georgia,GEO,2010,36.8
+Ghana,GHA,2010,11.4
+Guinea,GIN,2010,1.9
+"Gambia, The",GMB,2010,10.7
+Guinea-Bissau,GNB,2010,10.7
+Equatorial Guinea,GNQ,2010,10.8
+Greece,GRC,2010,32.4
+Guatemala,GTM,2010,5.7
+Guyana,GUY,2010,23.3
+High income,HIC,2010,18.52
+"Hong Kong SAR, China",HKG,2010,12.1
+Honduras,HND,2010,9.1
+Heavily indebted poor countries (HIPC),HPC,2010,11.68
+Croatia,HRV,2010,33.5
+Haiti,HTI,2010,19.3
+Hungary,HUN,2010,26.6
+IBRD only,IBD,2010,13.96
+IDA & IBRD total,IBT,2010,13.23
+IDA total,IDA,2010,11.25
+IDA blend,IDB,2010,10.55
+Indonesia,IDN,2010,25.0
+IDA only,IDX,2010,11.66
+India,IND,2010,10.2
+Ireland,IRL,2010,28.0
+"Iran, Islamic Rep.",IRN,2010,28.4
+Iraq,IRQ,2010,32.3
+Iceland,ISL,2010,16.1
+Israel,ISR,2010,13.6
+Italy,ITA,2010,27.8
+Jamaica,JAM,2010,30.0
+Jordan,JOR,2010,30.1
+Japan,JPN,2010,9.1
+Kazakhstan,KAZ,2010,6.0
+Kenya,KEN,2010,17.1
+Kyrgyz Republic,KGZ,2010,16.6
+Cambodia,KHM,2010,0.9
+"Korea, Rep.",KOR,2010,9.7
+Kuwait,KWT,2010,10.6
+Latin America & Caribbean (excluding high income),LAC,2010,14.91
+Lao PDR,LAO,2010,3.2
+Lebanon,LBN,2010,20.9
+Liberia,LBR,2010,5.0
+Libya,LBY,2010,43.8
+Latin America & Caribbean,LCN,2010,15.13
+Least developed countries: UN classification,LDC,2010,11.41
+Low income,LIC,2010,10.39
+Sri Lanka,LKA,2010,18.8
+Lower middle income,LMC,2010,13.06
+Low & middle income,LMY,2010,13.14
+Lesotho,LSO,2010,35.6
+Late-demographic dividend,LTE,2010,11.59
+Lithuania,LTU,2010,35.2
+Luxembourg,LUX,2010,14.5
+Latvia,LVA,2010,34.9
+"Macao SAR, China",MAC,2010,5.3
+Morocco,MAR,2010,17.7
+Moldova,MDA,2010,17.7
+Madagascar,MDG,2010,6.2
+Maldives,MDV,2010,25.4
+Middle East & North Africa,MEA,2010,25.92
+Mexico,MEX,2010,9.4
+Middle income,MIC,2010,13.45
+"Macedonia, FYR",MKD,2010,53.7
+Mali,MLI,2010,10.3
+Malta,MLT,2010,13.2
+Myanmar,MMR,2010,9.4
+Middle East & North Africa (excluding high income),MNA,2010,26.5
+Montenegro,MNE,2010,46.0
+Mongolia,MNG,2010,14.1
+Mozambique,MOZ,2010,40.7
+Mauritania,MRT,2010,46.7
+Mauritius,MUS,2010,23.1
+Malawi,MWI,2010,13.8
+Malaysia,MYS,2010,11.0
+North America,NAC,2010,18.33
+Namibia,NAM,2010,44.1
+Niger,NER,2010,7.2
+Nigeria,NGA,2010,13.8
+Nicaragua,NIC,2010,12.3
+Netherlands,NLD,2010,8.8
+Norway,NOR,2010,9.2
+Nepal,NPL,2010,4.0
+New Zealand,NZL,2010,17.0
+OECD members,OED,2010,17.25
+Oman,OMN,2010,19.3
+Other small states,OSS,2010,24.26
+Pakistan,PAK,2010,8.2
+Panama,PAN,2010,14.9
+Peru,PER,2010,9.0
+Philippines,PHL,2010,16.8
+Papua New Guinea,PNG,2010,5.4
+Poland,POL,2010,23.4
+Pre-demographic dividend,PRE,2010,14.0
+Puerto Rico,PRI,2010,30.6
+"Korea, Dem. People’s Rep.",PRK,2010,10.2
+Portugal,PRT,2010,22.3
+Paraguay,PRY,2010,11.9
+Post-demographic dividend,PST,2010,17.8
+Qatar,QAT,2010,1.5
+Romania,ROU,2010,22.3
+Russian Federation,RUS,2010,16.8
+Rwanda,RWA,2010,0.7
+South Asia,SAS,2010,9.94
+Saudi Arabia,SAU,2010,29.8
+Sudan,SDN,2010,22.8
+Senegal,SEN,2010,13.0
+Singapore,SGP,2010,9.9
+Solomon Islands,SLB,2010,9.1
+Sierra Leone,SLE,2010,5.1
+El Salvador,SLV,2010,13.0
+Somalia,SOM,2010,10.5
+Serbia,SRB,2010,45.5
+Sub-Saharan Africa (excluding high income),SSA,2010,14.65
+Sub-Saharan Africa,SSF,2010,14.65
+Small states,SST,2010,24.04
+Suriname,SUR,2010,20.7
+Slovak Republic,SVK,2010,33.7
+Slovenia,SVN,2010,14.6
+Sweden,SWE,2010,25.2
+Swaziland,SWZ,2010,42.0
+Syrian Arab Republic,SYR,2010,19.3
+Chad,TCD,2010,10.4
+East Asia & Pacific (IDA & IBRD countries),TEA,2010,11.01
+Europe & Central Asia (IDA & IBRD countries),TEC,2010,19.65
+Togo,TGO,2010,10.8
+Thailand,THA,2010,4.0
+Tajikistan,TJK,2010,17.3
+Turkmenistan,TKM,2010,20.6
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2010,15.17
+Middle East & North Africa (IDA & IBRD countries),TMN,2010,26.37
+Timor-Leste,TLS,2010,13.1
+South Asia (IDA & IBRD),TSA,2010,9.94
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2010,14.65
+Trinidad and Tobago,TTO,2010,14.0
+Tunisia,TUN,2010,29.4
+Turkey,TUR,2010,21.2
+Tanzania,TZA,2010,5.6
+Uganda,UGA,2010,7.4
+Ukraine,UKR,2010,17.4
+Upper middle income,UMC,2010,13.92
+Uruguay,URY,2010,20.8
+United States,USA,2010,18.7
+Uzbekistan,UZB,2010,20.6
+"Venezuela, RB",VEN,2010,17.5
+Vietnam,VNM,2010,6.1
+West Bank and Gaza,PSE,2010,37.7
+World,WLD,2010,13.78
+"Yemen, Rep.",YEM,2010,30.3
+South Africa,ZAF,2010,50.8
+"Congo, Dem. Rep.",COD,2010,12.3
+Zambia,ZMB,2010,26.4
+Zimbabwe,ZWE,2010,9.6
+Afghanistan,AFG,2011,20.9
+Angola,AGO,2011,10.7
+Albania,ALB,2011,27.0
+Arab World,ARB,2011,28.12
+United Arab Emirates,ARE,2011,9.8
+Argentina,ARG,2011,18.8
+Armenia,ARM,2011,38.7
+Australia,AUS,2011,11.4
+Austria,AUT,2011,8.2
+Azerbaijan,AZE,2011,14.5
+Burundi,BDI,2011,10.8
+Belgium,BEL,2011,18.6
+Benin,BEN,2011,2.0
+Burkina Faso,BFA,2011,5.3
+Bangladesh,BGD,2011,8.2
+Bulgaria,BGR,2011,25.2
+Bahrain,BHR,2011,11.4
+"Bahamas, The",BHS,2011,27.2
+Bosnia and Herzegovina,BIH,2011,57.1
+Belarus,BLR,2011,12.5
+Belize,BLZ,2011,24.3
+Bolivia,BOL,2011,5.5
+Brazil,BRA,2011,15.2
+Barbados,BRB,2011,25.5
+Brunei Darussalam,BRN,2011,10.9
+Bhutan,BTN,2011,8.4
+Botswana,BWA,2011,33.2
+Central African Republic,CAF,2011,10.8
+Canada,CAN,2011,14.1
+Central Europe and the Baltics,CEB,2011,25.48
+Switzerland,CHE,2011,7.6
+Chile,CHL,2011,17.6
+China,CHN,2011,9.3
+Cote d'Ivoire,CIV,2011,6.3
+Cameroon,CMR,2011,6.4
+"Congo, Rep.",COG,2011,10.8
+Colombia,COL,2011,23.2
+Comoros,COM,2011,10.6
+Cabo Verde,CPV,2011,18.1
+Costa Rica,CRI,2011,17.0
+Caribbean small states,CSS,2011,23.86
+Cuba,CUB,2011,6.7
+Cyprus,CYP,2011,21.4
+Czech Republic,CZE,2011,17.9
+Germany,DEU,2011,8.4
+Denmark,DNK,2011,14.3
+Dominican Republic,DOM,2011,30.0
+Algeria,DZA,2011,22.5
+East Asia & Pacific (excluding high income),EAP,2011,10.69
+Early-demographic dividend,EAR,2011,14.18
+East Asia & Pacific,EAS,2011,10.59
+Europe & Central Asia (excluding high income),ECA,2011,18.33
+Europe & Central Asia,ECS,2011,20.23
+Ecuador,ECU,2011,10.7
+"Egypt, Arab Rep.",EGY,2011,33.9
+Euro area,EMU,2011,22.91
+Eritrea,ERI,2011,10.6
+Spain,ESP,2011,47.1
+Estonia,EST,2011,22.6
+Ethiopia,ETH,2011,7.5
+European Union,EUU,2011,22.79
+Fragile and conflict affected situations,FCS,2011,16.68
+Finland,FIN,2011,18.9
+Fiji,FJI,2011,20.1
+France,FRA,2011,21.9
+Gabon,GAB,2011,34.5
+United Kingdom,GBR,2011,20.1
+Georgia,GEO,2011,36.6
+Ghana,GHA,2011,9.4
+Guinea,GIN,2011,1.4
+"Gambia, The",GMB,2011,11.1
+Guinea-Bissau,GNB,2011,10.6
+Equatorial Guinea,GNQ,2011,10.6
+Greece,GRC,2011,44.1
+Guatemala,GTM,2011,7.4
+Guyana,GUY,2011,22.9
+High income,HIC,2011,18.18
+"Hong Kong SAR, China",HKG,2011,9.2
+Honduras,HND,2011,8.3
+Heavily indebted poor countries (HIPC),HPC,2011,11.63
+Croatia,HRV,2011,36.6
+Haiti,HTI,2011,16.7
+Hungary,HUN,2011,26.0
+IBRD only,IBD,2011,13.99
+IDA & IBRD total,IBT,2011,13.2
+IDA total,IDA,2011,11.12
+IDA blend,IDB,2011,10.25
+Indonesia,IDN,2011,21.4
+IDA only,IDX,2011,11.62
+India,IND,2011,10.3
+Ireland,IRL,2011,29.1
+"Iran, Islamic Rep.",IRN,2011,28.4
+Iraq,IRQ,2011,32.4
+Iceland,ISL,2011,14.6
+Israel,ISR,2011,11.6
+Italy,ITA,2011,29.1
+Jamaica,JAM,2011,29.5
+Jordan,JOR,2011,31.6
+Japan,JPN,2011,8.0
+Kazakhstan,KAZ,2011,5.3
+Kenya,KEN,2011,17.1
+Kyrgyz Republic,KGZ,2011,15.9
+Cambodia,KHM,2011,0.7
+"Korea, Rep.",KOR,2011,9.7
+Kuwait,KWT,2011,21.6
+Latin America & Caribbean (excluding high income),LAC,2011,14.24
+Lao PDR,LAO,2011,3.2
+Lebanon,LBN,2011,20.8
+Liberia,LBR,2011,5.0
+Libya,LBY,2011,42.6
+Latin America & Caribbean,LCN,2011,14.43
+Least developed countries: UN classification,LDC,2011,11.45
+Low income,LIC,2011,10.42
+Sri Lanka,LKA,2011,16.9
+Lower middle income,LMC,2011,13.13
+Low & middle income,LMY,2011,13.11
+Lesotho,LSO,2011,37.8
+Late-demographic dividend,LTE,2011,11.5
+Lithuania,LTU,2011,32.0
+Luxembourg,LUX,2011,16.8
+Latvia,LVA,2011,31.0
+"Macao SAR, China",MAC,2011,5.8
+Morocco,MAR,2011,17.8
+Moldova,MDA,2011,15.1
+Madagascar,MDG,2011,6.2
+Maldives,MDV,2011,25.5
+Middle East & North Africa,MEA,2011,28.71
+Mexico,MEX,2011,10.0
+Middle income,MIC,2011,13.42
+"Macedonia, FYR",MKD,2011,55.4
+Mali,MLI,2011,10.4
+Malta,MLT,2011,14.0
+Myanmar,MMR,2011,9.4
+Middle East & North Africa (excluding high income),MNA,2011,29.64
+Montenegro,MNE,2011,37.2
+Mongolia,MNG,2011,9.0
+Mozambique,MOZ,2011,40.7
+Mauritania,MRT,2011,46.7
+Mauritius,MUS,2011,21.7
+Malawi,MWI,2011,13.9
+Malaysia,MYS,2011,10.0
+North America,NAC,2011,17.09
+Namibia,NAM,2011,40.1
+Niger,NER,2011,7.3
+Nigeria,NGA,2011,13.8
+Nicaragua,NIC,2011,11.6
+Netherlands,NLD,2011,7.5
+Norway,NOR,2011,8.7
+Nepal,NPL,2011,4.0
+New Zealand,NZL,2011,17.2
+OECD members,OED,2011,16.76
+Oman,OMN,2011,19.0
+Other small states,OSS,2011,23.54
+Pakistan,PAK,2011,8.1
+Panama,PAN,2011,11.9
+Peru,PER,2011,9.5
+Philippines,PHL,2011,16.1
+Papua New Guinea,PNG,2011,5.3
+Poland,POL,2011,25.5
+Pre-demographic dividend,PRE,2011,14.07
+Puerto Rico,PRI,2011,30.1
+"Korea, Dem. People’s Rep.",PRK,2011,10.3
+Portugal,PRT,2011,30.0
+Paraguay,PRY,2011,10.2
+Post-demographic dividend,PST,2011,17.48
+Qatar,QAT,2011,1.7
+Romania,ROU,2011,23.9
+Russian Federation,RUS,2011,15.3
+Rwanda,RWA,2011,0.7
+South Asia,SAS,2011,10.0
+Saudi Arabia,SAU,2011,30.1
+Sudan,SDN,2011,22.7
+Senegal,SEN,2011,12.4
+Singapore,SGP,2011,9.2
+Solomon Islands,SLB,2011,8.9
+Sierra Leone,SLE,2011,5.1
+El Salvador,SLV,2011,12.0
+Somalia,SOM,2011,10.5
+Serbia,SRB,2011,50.4
+Sub-Saharan Africa (excluding high income),SSA,2011,14.52
+Sub-Saharan Africa,SSF,2011,14.52
+Small states,SST,2011,23.27
+Suriname,SUR,2011,19.0
+Slovak Republic,SVK,2011,33.1
+Slovenia,SVN,2011,15.8
+Sweden,SWE,2011,23.2
+Swaziland,SWZ,2011,42.2
+Syrian Arab Republic,SYR,2011,33.7
+Chad,TCD,2011,10.9
+East Asia & Pacific (IDA & IBRD countries),TEA,2011,10.69
+Europe & Central Asia (IDA & IBRD countries),TEC,2011,19.0
+Togo,TGO,2011,10.8
+Thailand,THA,2011,2.9
+Tajikistan,TJK,2011,16.4
+Turkmenistan,TKM,2011,21.0
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2011,14.45
+Middle East & North Africa (IDA & IBRD countries),TMN,2011,29.58
+Timor-Leste,TLS,2011,12.6
+South Asia (IDA & IBRD),TSA,2011,10.0
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2011,14.52
+Trinidad and Tobago,TTO,2011,11.2
+Tunisia,TUN,2011,42.7
+Turkey,TUR,2011,17.9
+Tanzania,TZA,2011,6.6
+Uganda,UGA,2011,7.4
+Ukraine,UKR,2011,19.0
+Upper middle income,UMC,2011,13.78
+Uruguay,URY,2011,17.9
+United States,USA,2011,17.4
+Uzbekistan,UZB,2011,20.6
+"Venezuela, RB",VEN,2011,17.4
+Vietnam,VNM,2011,5.3
+West Bank and Gaza,PSE,2011,34.1
+World,WLD,2011,13.71
+"Yemen, Rep.",YEM,2011,30.0
+South Africa,ZAF,2011,50.1
+"Congo, Dem. Rep.",COD,2011,12.3
+Zambia,ZMB,2011,26.6
+Zimbabwe,ZWE,2011,8.3
+Afghanistan,AFG,2012,19.7
+Angola,AGO,2012,10.7
+Albania,ALB,2012,28.3
+Arab World,ARB,2012,29.11
+United Arab Emirates,ARE,2012,9.8
+Argentina,ARG,2012,18.4
+Armenia,ARM,2012,35.0
+Australia,AUS,2012,11.7
+Austria,AUT,2012,8.7
+Azerbaijan,AZE,2012,14.3
+Burundi,BDI,2012,10.8
+Belgium,BEL,2012,19.7
+Benin,BEN,2012,2.0
+Burkina Faso,BFA,2012,5.2
+Bangladesh,BGD,2012,8.2
+Bulgaria,BGR,2012,28.2
+Bahrain,BHR,2012,10.5
+"Bahamas, The",BHS,2012,30.4
+Bosnia and Herzegovina,BIH,2012,61.7
+Belarus,BLR,2012,11.8
+Belize,BLZ,2012,26.0
+Bolivia,BOL,2012,5.5
+Brazil,BRA,2012,14.4
+Barbados,BRB,2012,26.5
+Brunei Darussalam,BRN,2012,11.0
+Bhutan,BTN,2012,6.4
+Botswana,BWA,2012,33.3
+Central African Republic,CAF,2012,10.7
+Canada,CAN,2012,14.3
+Central Europe and the Baltics,CEB,2012,26.32
+Switzerland,CHE,2012,8.5
+Chile,CHL,2012,16.2
+China,CHN,2012,9.7
+Cote d'Ivoire,CIV,2012,6.0
+Cameroon,CMR,2012,6.4
+"Congo, Rep.",COG,2012,10.8
+Colombia,COL,2012,20.6
+Comoros,COM,2012,10.5
+Cabo Verde,CPV,2012,18.3
+Costa Rica,CRI,2012,18.8
+Caribbean small states,CSS,2012,25.98
+Cuba,CUB,2012,6.8
+Cyprus,CYP,2012,26.8
+Czech Republic,CZE,2012,19.6
+Germany,DEU,2012,8.1
+Denmark,DNK,2012,14.1
+Dominican Republic,DOM,2012,30.9
+Algeria,DZA,2012,26.3
+East Asia & Pacific (excluding high income),EAP,2012,10.89
+Early-demographic dividend,EAR,2012,14.33
+East Asia & Pacific,EAS,2012,10.75
+Europe & Central Asia (excluding high income),ECA,2012,17.84
+Europe & Central Asia,ECS,2012,21.1
+Ecuador,ECU,2012,10.9
+"Egypt, Arab Rep.",EGY,2012,37.9
+Euro area,EMU,2012,25.81
+Eritrea,ERI,2012,10.6
+Spain,ESP,2012,54.3
+Estonia,EST,2012,21.0
+Ethiopia,ETH,2012,7.9
+European Union,EUU,2012,25.03
+Fragile and conflict affected situations,FCS,2012,16.61
+Finland,FIN,2012,17.8
+Fiji,FJI,2012,20.2
+France,FRA,2012,23.8
+Gabon,GAB,2012,34.6
+United Kingdom,GBR,2012,21.4
+Georgia,GEO,2012,33.8
+Ghana,GHA,2012,7.4
+Guinea,GIN,2012,1.4
+"Gambia, The",GMB,2012,10.7
+Guinea-Bissau,GNB,2012,11.0
+Equatorial Guinea,GNQ,2012,10.7
+Greece,GRC,2012,54.7
+Guatemala,GTM,2012,5.6
+Guyana,GUY,2012,23.1
+High income,HIC,2012,18.65
+"Hong Kong SAR, China",HKG,2012,9.3
+Honduras,HND,2012,7.1
+Heavily indebted poor countries (HIPC),HPC,2012,11.49
+Croatia,HRV,2012,44.1
+Haiti,HTI,2012,17.3
+Hungary,HUN,2012,27.9
+IBRD only,IBD,2012,14.21
+IDA & IBRD total,IBT,2012,13.31
+IDA total,IDA,2012,11.04
+IDA blend,IDB,2012,10.17
+Indonesia,IDN,2012,20.3
+IDA only,IDX,2012,11.52
+India,IND,2012,10.7
+Ireland,IRL,2012,30.4
+"Iran, Islamic Rep.",IRN,2012,28.3
+Iraq,IRQ,2012,32.4
+Iceland,ISL,2012,13.4
+Israel,ISR,2012,12.3
+Italy,ITA,2012,35.2
+Jamaica,JAM,2012,32.9
+Jordan,JOR,2012,31.3
+Japan,JPN,2012,7.8
+Kazakhstan,KAZ,2012,4.6
+Kenya,KEN,2012,17.3
+Kyrgyz Republic,KGZ,2012,16.6
+Cambodia,KHM,2012,0.5
+"Korea, Rep.",KOR,2012,8.9
+Kuwait,KWT,2012,21.1
+Latin America & Caribbean (excluding high income),LAC,2012,13.52
+Lao PDR,LAO,2012,3.3
+Lebanon,LBN,2012,20.8
+Liberia,LBR,2012,5.0
+Libya,LBY,2012,46.2
+Latin America & Caribbean,LCN,2012,13.7
+Least developed countries: UN classification,LDC,2012,11.43
+Low income,LIC,2012,10.41
+Sri Lanka,LKA,2012,16.6
+Lower middle income,LMC,2012,13.23
+Low & middle income,LMY,2012,13.23
+Lesotho,LSO,2012,36.0
+Late-demographic dividend,LTE,2012,11.57
+Lithuania,LTU,2012,26.2
+Luxembourg,LUX,2012,18.5
+Latvia,LVA,2012,28.3
+"Macao SAR, China",MAC,2012,5.0
+Morocco,MAR,2012,18.5
+Moldova,MDA,2012,13.1
+Madagascar,MDG,2012,6.2
+Maldives,MDV,2012,26.6
+Middle East & North Africa,MEA,2012,29.65
+Mexico,MEX,2012,9.5
+Middle income,MIC,2012,13.57
+"Macedonia, FYR",MKD,2012,53.8
+Mali,MLI,2012,10.5
+Malta,MLT,2012,14.3
+Myanmar,MMR,2012,9.3
+Middle East & North Africa (excluding high income),MNA,2012,30.89
+Montenegro,MNE,2012,41.3
+Mongolia,MNG,2012,9.6
+Mozambique,MOZ,2012,40.7
+Mauritania,MRT,2012,46.5
+Mauritius,MUS,2012,23.7
+Malawi,MWI,2012,14.0
+Malaysia,MYS,2012,10.2
+North America,NAC,2012,16.29
+Namibia,NAM,2012,34.2
+Niger,NER,2012,7.2
+Nigeria,NGA,2012,13.7
+Nicaragua,NIC,2012,10.6
+Netherlands,NLD,2012,9.5
+Norway,NOR,2012,8.6
+Nepal,NPL,2012,4.0
+New Zealand,NZL,2012,17.7
+OECD members,OED,2012,17.09
+Oman,OMN,2012,18.8
+Other small states,OSS,2012,22.87
+Pakistan,PAK,2012,8.1
+Panama,PAN,2012,10.0
+Peru,PER,2012,8.5
+Philippines,PHL,2012,16.4
+Papua New Guinea,PNG,2012,5.4
+Poland,POL,2012,26.4
+Pre-demographic dividend,PRE,2012,13.96
+Puerto Rico,PRI,2012,27.4
+"Korea, Dem. People’s Rep.",PRK,2012,10.7
+Portugal,PRT,2012,37.6
+Paraguay,PRY,2012,10.4
+Post-demographic dividend,PST,2012,18.02
+Qatar,QAT,2012,1.6
+Romania,ROU,2012,22.8
+Russian Federation,RUS,2012,15.0
+Rwanda,RWA,2012,0.7
+South Asia,SAS,2012,10.27
+Saudi Arabia,SAU,2012,28.0
+Sudan,SDN,2012,22.7
+Senegal,SEN,2012,12.3
+Singapore,SGP,2012,9.0
+Solomon Islands,SLB,2012,9.3
+Sierra Leone,SLE,2012,5.0
+El Salvador,SLV,2012,11.9
+Somalia,SOM,2012,10.5
+Serbia,SRB,2012,50.6
+Sub-Saharan Africa (excluding high income),SSA,2012,14.5
+Sub-Saharan Africa,SSF,2012,14.5
+Small states,SST,2012,23.14
+Suriname,SUR,2012,17.4
+Slovak Republic,SVK,2012,33.9
+Slovenia,SVN,2012,20.6
+Sweden,SWE,2012,24.2
+Swaziland,SWZ,2012,42.0
+Syrian Arab Republic,SYR,2012,33.7
+Chad,TCD,2012,10.6
+East Asia & Pacific (IDA & IBRD countries),TEA,2012,10.89
+Europe & Central Asia (IDA & IBRD countries),TEC,2012,18.68
+Togo,TGO,2012,10.7
+Thailand,THA,2012,3.1
+Tajikistan,TJK,2012,15.4
+Turkmenistan,TKM,2012,20.7
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2012,13.71
+Middle East & North Africa (IDA & IBRD countries),TMN,2012,30.8
+Timor-Leste,TLS,2012,13.4
+South Asia (IDA & IBRD),TSA,2012,10.27
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2012,14.5
+Trinidad and Tobago,TTO,2012,12.4
+Tunisia,TUN,2012,32.8
+Turkey,TUR,2012,17.1
+Tanzania,TZA,2012,6.0
+Uganda,UGA,2012,7.4
+Ukraine,UKR,2012,17.3
+Upper middle income,UMC,2012,13.99
+Uruguay,URY,2012,18.5
+United States,USA,2012,16.5
+Uzbekistan,UZB,2012,20.6
+"Venezuela, RB",VEN,2012,17.1
+Vietnam,VNM,2012,5.0
+West Bank and Gaza,PSE,2012,37.3
+World,WLD,2012,13.87
+"Yemen, Rep.",YEM,2012,30.2
+South Africa,ZAF,2012,52.2
+"Congo, Dem. Rep.",COD,2012,12.3
+Zambia,ZMB,2012,26.6
+Zimbabwe,ZWE,2012,8.3
+Afghanistan,AFG,2013,21.1
+Angola,AGO,2013,10.6
+Albania,ALB,2013,28.7
+Arab World,ARB,2013,29.34
+United Arab Emirates,ARE,2013,9.9
+Argentina,ARG,2013,19.7
+Armenia,ARM,2013,32.5
+Australia,AUS,2013,12.2
+Austria,AUT,2013,9.1
+Azerbaijan,AZE,2013,13.4
+Burundi,BDI,2013,10.8
+Belgium,BEL,2013,23.1
+Benin,BEN,2013,1.8
+Burkina Faso,BFA,2013,5.2
+Bangladesh,BGD,2013,8.9
+Bulgaria,BGR,2013,29.7
+Bahrain,BHR,2013,10.6
+"Bahamas, The",BHS,2013,30.8
+Bosnia and Herzegovina,BIH,2013,57.4
+Belarus,BLR,2013,12.0
+Belize,BLZ,2013,22.4
+Bolivia,BOL,2013,5.1
+Brazil,BRA,2013,14.7
+Barbados,BRB,2013,26.2
+Brunei Darussalam,BRN,2013,11.3
+Bhutan,BTN,2013,10.4
+Botswana,BWA,2013,32.8
+Central African Republic,CAF,2013,12.0
+Canada,CAN,2013,13.8
+Central Europe and the Baltics,CEB,2013,26.78
+Switzerland,CHE,2013,8.8
+Chile,CHL,2013,16.1
+China,CHN,2013,10.1
+Cote d'Ivoire,CIV,2013,6.0
+Cameroon,CMR,2013,6.3
+"Congo, Rep.",COG,2013,10.8
+Colombia,COL,2013,16.9
+Comoros,COM,2013,10.5
+Cabo Verde,CPV,2013,18.3
+Costa Rica,CRI,2013,19.9
+Caribbean small states,CSS,2013,26.48
+Cuba,CUB,2013,6.9
+Cyprus,CYP,2013,36.9
+Czech Republic,CZE,2013,18.9
+Germany,DEU,2013,7.8
+Denmark,DNK,2013,13.0
+Dominican Republic,DOM,2013,31.9
+Algeria,DZA,2013,20.4
+East Asia & Pacific (excluding high income),EAP,2013,11.51
+Early-demographic dividend,EAR,2013,14.22
+East Asia & Pacific,EAS,2013,11.3
+Europe & Central Asia (excluding high income),ECA,2013,17.3
+Europe & Central Asia,ECS,2013,21.18
+Ecuador,ECU,2013,9.8
+"Egypt, Arab Rep.",EGY,2013,41.7
+Euro area,EMU,2013,26.94
+Eritrea,ERI,2013,10.8
+Spain,ESP,2013,57.1
+Estonia,EST,2013,18.7
+Ethiopia,ETH,2013,6.6
+European Union,EUU,2013,25.72
+Fragile and conflict affected situations,FCS,2013,16.6
+Finland,FIN,2013,19.6
+Fiji,FJI,2013,19.6
+France,FRA,2013,23.7
+Gabon,GAB,2013,35.7
+United Kingdom,GBR,2013,20.3
+Georgia,GEO,2013,35.7
+Ghana,GHA,2013,1.9
+Guinea,GIN,2013,1.5
+"Gambia, The",GMB,2013,10.7
+Guinea-Bissau,GNB,2013,11.0
+Equatorial Guinea,GNQ,2013,11.0
+Greece,GRC,2013,58.0
+Guatemala,GTM,2013,5.7
+Guyana,GUY,2013,23.4
+High income,HIC,2013,18.59
+"Hong Kong SAR, China",HKG,2013,8.9
+Honduras,HND,2013,6.9
+Heavily indebted poor countries (HIPC),HPC,2013,11.06
+Croatia,HRV,2013,50.3
+Haiti,HTI,2013,17.0
+Hungary,HUN,2013,27.0
+IBRD only,IBD,2013,14.3
+IDA & IBRD total,IBT,2013,13.35
+IDA total,IDA,2013,11.03
+IDA blend,IDB,2013,10.48
+Indonesia,IDN,2013,21.8
+IDA only,IDX,2013,11.33
+India,IND,2013,10.4
+Ireland,IRL,2013,26.7
+"Iran, Islamic Rep.",IRN,2013,28.8
+Iraq,IRQ,2013,32.1
+Iceland,ISL,2013,11.1
+Israel,ISR,2013,10.7
+Italy,ITA,2013,39.7
+Jamaica,JAM,2013,35.7
+Jordan,JOR,2013,33.3
+Japan,JPN,2013,6.8
+Kazakhstan,KAZ,2013,4.1
+Kenya,KEN,2013,17.3
+Kyrgyz Republic,KGZ,2013,15.3
+Cambodia,KHM,2013,0.7
+"Korea, Rep.",KOR,2013,9.2
+Kuwait,KWT,2013,20.5
+Latin America & Caribbean (excluding high income),LAC,2013,13.21
+Lao PDR,LAO,2013,3.3
+Lebanon,LBN,2013,20.2
+Liberia,LBR,2013,4.6
+Libya,LBY,2013,47.0
+Latin America & Caribbean,LCN,2013,13.39
+Least developed countries: UN classification,LDC,2013,11.41
+Low income,LIC,2013,10.22
+Sri Lanka,LKA,2013,18.4
+Lower middle income,LMC,2013,13.32
+Low & middle income,LMY,2013,13.27
+Lesotho,LSO,2013,30.5
+Late-demographic dividend,LTE,2013,11.82
+Lithuania,LTU,2013,21.9
+Luxembourg,LUX,2013,19.2
+Latvia,LVA,2013,23.1
+"Macao SAR, China",MAC,2013,3.5
+Morocco,MAR,2013,18.4
+Moldova,MDA,2013,13.5
+Madagascar,MDG,2013,5.6
+Maldives,MDV,2013,26.0
+Middle East & North Africa,MEA,2013,29.93
+Mexico,MEX,2013,9.4
+Middle income,MIC,2013,13.65
+"Macedonia, FYR",MKD,2013,51.8
+Mali,MLI,2013,10.5
+Malta,MLT,2013,14.1
+Myanmar,MMR,2013,9.3
+Middle East & North Africa (excluding high income),MNA,2013,31.21
+Montenegro,MNE,2013,40.5
+Mongolia,MNG,2013,9.6
+Mozambique,MOZ,2013,40.7
+Mauritania,MRT,2013,46.6
+Mauritius,MUS,2013,21.9
+Malawi,MWI,2013,13.9
+Malaysia,MYS,2013,10.6
+North America,NAC,2013,15.61
+Namibia,NAM,2013,40.6
+Niger,NER,2013,7.2
+Nigeria,NGA,2013,13.6
+Nicaragua,NIC,2013,7.7
+Netherlands,NLD,2013,11.0
+Norway,NOR,2013,9.1
+Nepal,NPL,2013,4.0
+New Zealand,NZL,2013,15.8
+OECD members,OED,2013,16.92
+Oman,OMN,2013,18.6
+Other small states,OSS,2013,23.21
+Pakistan,PAK,2013,8.3
+Panama,PAN,2013,10.1
+Peru,PER,2013,8.7
+Philippines,PHL,2013,16.6
+Papua New Guinea,PNG,2013,5.5
+Poland,POL,2013,27.2
+Pre-demographic dividend,PRE,2013,13.93
+Puerto Rico,PRI,2013,28.1
+"Korea, Dem. People’s Rep.",PRK,2013,10.6
+Portugal,PRT,2013,37.8
+Paraguay,PRY,2013,10.5
+Post-demographic dividend,PST,2013,17.89
+Qatar,QAT,2013,1.2
+Romania,ROU,2013,23.8
+Russian Federation,RUS,2013,14.1
+Rwanda,RWA,2013,0.7
+South Asia,SAS,2013,10.19
+Saudi Arabia,SAU,2013,28.7
+Sudan,SDN,2013,23.0
+Senegal,SEN,2013,13.0
+Singapore,SGP,2013,9.0
+Solomon Islands,SLB,2013,9.4
+Sierra Leone,SLE,2013,4.9
+El Salvador,SLV,2013,11.2
+Somalia,SOM,2013,10.6
+Serbia,SRB,2013,49.7
+Sub-Saharan Africa (excluding high income),SSA,2013,14.05
+Sub-Saharan Africa,SSF,2013,14.05
+Small states,SST,2013,23.47
+Suriname,SUR,2013,15.5
+Slovak Republic,SVK,2013,33.5
+Slovenia,SVN,2013,22.8
+Sweden,SWE,2013,23.8
+Swaziland,SWZ,2013,42.0
+Syrian Arab Republic,SYR,2013,32.4
+Chad,TCD,2013,10.7
+East Asia & Pacific (IDA & IBRD countries),TEA,2013,11.52
+Europe & Central Asia (IDA & IBRD countries),TEC,2013,18.28
+Togo,TGO,2013,10.7
+Thailand,THA,2013,3.2
+Tajikistan,TJK,2013,15.7
+Turkmenistan,TKM,2013,20.6
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2013,13.39
+Middle East & North Africa (IDA & IBRD countries),TMN,2013,31.11
+Timor-Leste,TLS,2013,13.4
+South Asia (IDA & IBRD),TSA,2013,10.19
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2013,14.05
+Trinidad and Tobago,TTO,2013,9.1
+Tunisia,TUN,2013,31.3
+Turkey,TUR,2013,16.5
+Tanzania,TZA,2013,5.3
+Uganda,UGA,2013,7.4
+Ukraine,UKR,2013,16.0
+Upper middle income,UMC,2013,14.09
+Uruguay,URY,2013,18.1
+United States,USA,2013,15.8
+Uzbekistan,UZB,2013,20.5
+"Venezuela, RB",VEN,2013,14.8
+Vietnam,VNM,2013,6.3
+West Bank and Gaza,PSE,2013,38.7
+World,WLD,2013,13.9
+"Yemen, Rep.",YEM,2013,30.2
+South Africa,ZAF,2013,51.4
+"Congo, Dem. Rep.",COD,2013,12.2
+Zambia,ZMB,2013,25.5
+Zimbabwe,ZWE,2013,8.9
+Afghanistan,AFG,2014,20.8
+Angola,AGO,2014,10.5
+Albania,ALB,2014,29.2
+Arab World,ARB,2014,29.7
+United Arab Emirates,ARE,2014,10.0
+Argentina,ARG,2014,21.3
+Armenia,ARM,2014,35.1
+Australia,AUS,2014,13.1
+Austria,AUT,2014,9.2
+Azerbaijan,AZE,2014,13.6
+Burundi,BDI,2014,10.7
+Belgium,BEL,2014,23.6
+Benin,BEN,2014,1.7
+Burkina Faso,BFA,2014,5.0
+Bangladesh,BGD,2014,9.1
+Bulgaria,BGR,2014,25.9
+Bahrain,BHR,2014,10.9
+"Bahamas, The",BHS,2014,30.1
+Bosnia and Herzegovina,BIH,2014,57.5
+Belarus,BLR,2014,12.0
+Belize,BLZ,2014,22.0
+Bolivia,BOL,2014,5.2
+Brazil,BRA,2014,15.2
+Barbados,BRB,2014,26.8
+Brunei Darussalam,BRN,2014,11.1
+Bhutan,BTN,2014,10.0
+Botswana,BWA,2014,33.9
+Central African Republic,CAF,2014,11.9
+Canada,CAN,2014,13.4
+Central Europe and the Baltics,CEB,2014,24.33
+Switzerland,CHE,2014,8.7
+Chile,CHL,2014,16.4
+China,CHN,2014,10.5
+Cote d'Ivoire,CIV,2014,5.8
+Cameroon,CMR,2014,6.7
+"Congo, Rep.",COG,2014,10.7
+Colombia,COL,2014,18.9
+Comoros,COM,2014,10.6
+Cabo Verde,CPV,2014,18.8
+Costa Rica,CRI,2014,19.2
+Caribbean small states,CSS,2014,24.6
+Cuba,CUB,2014,7.1
+Cyprus,CYP,2014,35.7
+Czech Republic,CZE,2014,16.7
+Germany,DEU,2014,7.6
+Denmark,DNK,2014,12.4
+Dominican Republic,DOM,2014,31.4
+Algeria,DZA,2014,20.0
+East Asia & Pacific (excluding high income),EAP,2014,11.79
+Early-demographic dividend,EAR,2014,14.35
+East Asia & Pacific,EAS,2014,11.57
+Europe & Central Asia (excluding high income),ECA,2014,17.25
+Europe & Central Asia,ECS,2014,20.89
+Ecuador,ECU,2014,10.8
+"Egypt, Arab Rep.",EGY,2014,42.0
+Euro area,EMU,2014,27.58
+Eritrea,ERI,2014,10.9
+Spain,ESP,2014,57.9
+Estonia,EST,2014,17.0
+Ethiopia,ETH,2014,7.1
+European Union,EUU,2014,25.12
+Fragile and conflict affected situations,FCS,2014,16.66
+Finland,FIN,2014,19.2
+Fiji,FJI,2014,18.6
+France,FRA,2014,23.9
+Gabon,GAB,2014,35.5
+United Kingdom,GBR,2014,16.7
+Georgia,GEO,2014,34.1
+Ghana,GHA,2014,3.3
+Guinea,GIN,2014,1.7
+"Gambia, The",GMB,2014,10.6
+Guinea-Bissau,GNB,2014,11.1
+Equatorial Guinea,GNQ,2014,12.6
+Greece,GRC,2014,53.9
+Guatemala,GTM,2014,5.4
+Guyana,GUY,2014,23.8
+High income,HIC,2014,17.83
+"Hong Kong SAR, China",HKG,2014,8.5
+Honduras,HND,2014,6.9
+Heavily indebted poor countries (HIPC),HPC,2014,11.12
+Croatia,HRV,2014,45.9
+Haiti,HTI,2014,17.1
+Hungary,HUN,2014,21.0
+IBRD only,IBD,2014,14.54
+IDA & IBRD total,IBT,2014,13.53
+IDA total,IDA,2014,11.13
+IDA blend,IDB,2014,10.62
+Indonesia,IDN,2014,21.8
+IDA only,IDX,2014,11.4
+India,IND,2014,10.4
+Ireland,IRL,2014,25.8
+"Iran, Islamic Rep.",IRN,2014,29.4
+Iraq,IRQ,2014,34.6
+Iceland,ISL,2014,10.9
+Israel,ISR,2014,11.0
+Italy,ITA,2014,44.1
+Jamaica,JAM,2014,30.5
+Jordan,JOR,2014,28.8
+Japan,JPN,2014,6.5
+Kazakhstan,KAZ,2014,3.5
+Kenya,KEN,2014,17.4
+Kyrgyz Republic,KGZ,2014,14.7
+Cambodia,KHM,2014,0.9
+"Korea, Rep.",KOR,2014,10.4
+Kuwait,KWT,2014,19.4
+Latin America & Caribbean (excluding high income),LAC,2014,13.86
+Lao PDR,LAO,2014,3.4
+Lebanon,LBN,2014,20.7
+Liberia,LBR,2014,4.6
+Libya,LBY,2014,48.9
+Latin America & Caribbean,LCN,2014,14.03
+Least developed countries: UN classification,LDC,2014,11.46
+Low income,LIC,2014,10.23
+Sri Lanka,LKA,2014,19.1
+Lower middle income,LMC,2014,13.38
+Low & middle income,LMY,2014,13.47
+Lesotho,LSO,2014,33.0
+Late-demographic dividend,LTE,2014,12.07
+Lithuania,LTU,2014,21.5
+Luxembourg,LUX,2014,16.0
+Latvia,LVA,2014,19.3
+"Macao SAR, China",MAC,2014,2.9
+Morocco,MAR,2014,20.2
+Moldova,MDA,2014,8.5
+Madagascar,MDG,2014,5.2
+Maldives,MDV,2014,26.9
+Middle East & North Africa,MEA,2014,30.4
+Mexico,MEX,2014,9.9
+Middle income,MIC,2014,13.89
+"Macedonia, FYR",MKD,2014,50.8
+Mali,MLI,2014,10.5
+Malta,MLT,2014,13.6
+Myanmar,MMR,2014,9.5
+Middle East & North Africa (excluding high income),MNA,2014,31.68
+Montenegro,MNE,2014,39.5
+Mongolia,MNG,2014,9.3
+Mozambique,MOZ,2014,40.7
+Mauritania,MRT,2014,46.6
+Mauritius,MUS,2014,21.2
+Malawi,MWI,2014,13.8
+Malaysia,MYS,2014,6.7
+North America,NAC,2014,13.94
+Namibia,NAM,2014,38.7
+Niger,NER,2014,7.1
+Nigeria,NGA,2014,13.6
+Nicaragua,NIC,2014,7.6
+Netherlands,NLD,2014,11.1
+Norway,NOR,2014,8.4
+Nepal,NPL,2014,4.0
+New Zealand,NZL,2014,14.6
+OECD members,OED,2014,16.41
+Oman,OMN,2014,18.8
+Other small states,OSS,2014,23.32
+Pakistan,PAK,2014,8.6
+Panama,PAN,2014,11.0
+Peru,PER,2014,9.2
+Philippines,PHL,2014,16.4
+Papua New Guinea,PNG,2014,5.4
+Poland,POL,2014,24.0
+Pre-demographic dividend,PRE,2014,13.98
+Puerto Rico,PRI,2014,27.8
+"Korea, Dem. People’s Rep.",PRK,2014,10.6
+Portugal,PRT,2014,36.8
+Paraguay,PRY,2014,9.3
+Post-demographic dividend,PST,2014,17.2
+Qatar,QAT,2014,1.3
+Romania,ROU,2014,25.1
+Russian Federation,RUS,2014,12.9
+Rwanda,RWA,2014,0.7
+South Asia,SAS,2014,10.25
+Saudi Arabia,SAU,2014,29.5
+Sudan,SDN,2014,23.3
+Senegal,SEN,2014,13.0
+Singapore,SGP,2014,9.6
+Solomon Islands,SLB,2014,9.5
+Sierra Leone,SLE,2014,4.9
+El Salvador,SLV,2014,11.7
+Somalia,SOM,2014,10.6
+Serbia,SRB,2014,49.5
+Sub-Saharan Africa (excluding high income),SSA,2014,14.12
+Sub-Saharan Africa,SSF,2014,14.12
+Small states,SST,2014,23.19
+Suriname,SUR,2014,17.9
+Slovak Republic,SVK,2014,31.1
+Slovenia,SVN,2014,20.8
+Sweden,SWE,2014,22.8
+Swaziland,SWZ,2014,42.6
+Syrian Arab Republic,SYR,2014,30.1
+Chad,TCD,2014,10.5
+East Asia & Pacific (IDA & IBRD countries),TEA,2014,11.81
+Europe & Central Asia (IDA & IBRD countries),TEC,2014,17.97
+Togo,TGO,2014,10.7
+Thailand,THA,2014,3.9
+Tajikistan,TJK,2014,15.5
+Turkmenistan,TKM,2014,20.2
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2014,14.04
+Middle East & North Africa (IDA & IBRD countries),TMN,2014,31.52
+Timor-Leste,TLS,2014,14.0
+South Asia (IDA & IBRD),TSA,2014,10.25
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2014,14.12
+Trinidad and Tobago,TTO,2014,10.6
+Tunisia,TUN,2014,31.8
+Turkey,TUR,2014,17.7
+Tanzania,TZA,2014,5.5
+Uganda,UGA,2014,6.8
+Ukraine,UKR,2014,16.9
+Upper middle income,UMC,2014,14.58
+Uruguay,URY,2014,19.1
+United States,USA,2014,14.0
+Uzbekistan,UZB,2014,20.3
+"Venezuela, RB",VEN,2014,17.1
+Vietnam,VNM,2014,6.3
+West Bank and Gaza,PSE,2014,42.7
+World,WLD,2014,13.99
+"Yemen, Rep.",YEM,2014,29.9
+South Africa,ZAF,2014,52.6
+"Congo, Dem. Rep.",COD,2014,11.9
+Zambia,ZMB,2014,25.1
+Zimbabwe,ZWE,2014,9.4
