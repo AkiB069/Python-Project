@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 from dash import Dash, dcc, html, Input, Output
 
-df = pd.read_csv('/processed_unemployment_data.csv')
+df = pd.read_csv('./processed_unemployment_data.csv')
 
 app = Dash(__name__)
 
